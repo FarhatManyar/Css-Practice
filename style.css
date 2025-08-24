@@ -1,0 +1,38 @@
+   body{
+    background-color:paleturquoise;
+   } 
+ 
+ 
+ .heading{
+            color: tomato;
+            font font-size: 22px;
+            margin-left: 20px
+        }
+    
+
+    .navbar{
+        background-color: pink; 
+        padding:5px 10px 10px 5px;
+    }
+   .nav-item{
+   margin: 0 10px;
+   color: tomato;
+  }
+    .btn{
+   border: dashed;
+   background-color: brown;
+   border-radius: 2px;
+   color: aquamarine;
+}
+  .btn-primary{
+    border: dashed;
+    background-color: blue;
+     border-radius: 3px;
+    color: azure;
+  }
+  .btn-secondary{
+    border: none;
+    background-color: lightgreen;
+     border-radius: 5px;
+    color: black;
+  }
